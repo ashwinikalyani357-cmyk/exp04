@@ -1,7 +1,5 @@
 name: PCA Data Validation
-
 on: [push]
-
 jobs:
   run_pca:
     runs-on: ubuntu-latest
